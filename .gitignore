@@ -43,6 +43,11 @@ Thumbs.db
 # Logs
 *.log
 
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
 # Jupyter / IPython
 .ipynb_checkpoints/
 *.ipynb
